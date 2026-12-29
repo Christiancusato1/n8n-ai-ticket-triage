@@ -74,6 +74,16 @@ No dependencies: Node ≥ 20 only.
 - Add a retrieval step with your docs or FAQ so drafts cite real answers.
 - Log every decision to a sheet or database and track auto-reply acceptance rate.
 
+## Use it as an agent skill
+
+The same triage logic is packaged as an agent skill in [`agent-skill/`](agent-skill/): a `SKILL.md` plus a small Node checker, so Claude Code, Codex, Cursor or any agent that reads `SKILL.md` can triage a batch of tickets without n8n.
+
+- Classifies each ticket (category, priority, sentiment, language), writes a summary and drafts a reply in the customer's language.
+- Sends refunds, legal, security, urgent and low-confidence tickets to a person; it never sends anything to a customer.
+- `scripts/route.mjs` checks every result against [`references/triage-schema.json`](agent-skill/references/triage-schema.json) and applies the routing rules (Node 18+, no network).
+
+To install it, copy the folder into your agent's skills directory, for example `~/.claude/skills/support-ticket-triage/` for Claude Code. It is also listed on [Agensi](https://www.agensi.io/creators/christian-cusato).
+
 ## License
 
 MIT

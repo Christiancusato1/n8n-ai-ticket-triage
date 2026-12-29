@@ -1,0 +1,30 @@
+[
+  {
+    "id": "T-1001",
+    "customer_email": "maria@example.com",
+    "plan": "pro",
+    "subject": "Me cobraron dos veces este mes",
+    "body": "Hola, revisando mi estado de cuenta veo dos cargos de $49 del 3 de diciembre. Necesito que me devuelvan uno, por favor."
+  },
+  {
+    "id": "T-1002",
+    "customer_email": "john@example.com",
+    "plan": "starter",
+    "subject": "How do I export my data to CSV?",
+    "body": "Hi, I'd like to export all my contacts to a CSV file. Is there a way to do that from the dashboard?"
+  },
+  {
+    "id": "T-1003",
+    "customer_email": "ops@example.com",
+    "plan": "enterprise",
+    "subject": "API returning 500 for all requests",
+    "body": "Since 09:10 UTC every call to /v2/orders returns HTTP 500. Our checkout is down. Please escalate."
+  },
+  {
+    "id": "T-1004",
+    "customer_email": "luca@example.com",
+    "plan": "pro",
+    "subject": "Non riesco a cambiare la password",
+    "body": "Buongiorno, quando provo a reimpostare la password non ricevo l'email. Ho già controllato lo spam."
+  }
+]
